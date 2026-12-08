@@ -1,6 +1,5 @@
-framework module BiometricSdk {
+framework module "BiometricSdk" {
     umbrella header "BiometricSdk.h"
-
     export *
     module * { export * }
 }
